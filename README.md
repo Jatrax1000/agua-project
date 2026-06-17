@@ -4,8 +4,7 @@ Avaliação prática — IFCE Campus Boa Viagem · ADS — Programação Web I �
 
 ## 👥 Dupla
 
-- [Nome 1]
-- [Nome 2]
+- David Rocha Pereira 
 
 ## 🛠 Tecnologias Usadas
 
